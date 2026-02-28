@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>E-Shop Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <h2 class="logo">MSR SHOPPING </h2>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="tv.html">TV</a>
+    <a href="home.html">Home & Furniture</a>
+    <a href="login.html">Login</a>
+     <a href="cart.html" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+    <span class="cart">🛒 0</span>
+  </div>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+  MAKARA SANKRANTHI OFFER
+</div>
+
+<!-- Products -->
+<h2 class="title">Featured Products</h2>
+
+<div class="product-container">
+
+  <div class="product-card">
+    <div class="image-box">Mobile Image</div>
+    <h3>Smart Phone</h3>
+    <p class="price">₹15,000</p>
+    <span class="discount">20% OFF</span>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <div class="image-box">Shoes Image</div>
+    <h3>Running Shoes</h3>
+    <p class="price">₹2,999</p>
+    <span class="discount">30% OFF</span>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <div class="image-box">Laptop Image</div>
+    <h3>Laptop</h3>
+    <p class="price">₹55,000</p>
+    <span class="discount">15% OFF</span>
+   <button onclick="addToCart('Smart Phone',15000)">Add to Cart</button>
+
+  </div>
+
+</div>
+<footer>
+    <div style="background:#2563eb;color:white;padding:20px;text-align:center;margin-top:40px;">
+  <h3>E-Shop</h3>
+  <p>India’s Trusted Online Shopping Platform</p>
+  <p>Shop Mobiles, Fashion, Electronics, TVs & Furniture at Best Prices</p>
+  <p>Email: support@eshop.com | Phone: +91 9876543210</p>
+  <p> 2026 E-Shop. All rights reserved.</p>
+</div>
+
+</footer>
+
+</body>
+<script src="cart.js"></script>
+
+</html>

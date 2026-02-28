@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Electronics | E-Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+  <h2 class="logo">E-Shop</h2>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="fashion.html">Fashion</a>
+    <a href="mobiles.html">Mobiles</a>
+    <a href="electronics.html">Electronics</a>
+    <a href="tv.html">TV</a>
+    <span class="cart">🛒 0</span>
+  </div>
+</div>
+
+<div class="banner">
+  Electronics Store
+</div>
+
+<h2 class="title">Top Electronics</h2>
+
+<div class="product-container">
+
+  <div class="product-card">
+    <div class="image-box">Laptop</div>
+    <h3>Dell Laptop</h3>
+    <p class="price">₹60,000</p>
+    <span class="discount">15% OFF</span>
+    <button onclick="addToCart('Dell Laptop',60000)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <div class="image-box">Camera</div>
+    <h3>DSLR Camera</h3>
+    <p class="price">₹45,000</p>
+    <span class="discount">20% OFF</span>
+    <button onclick="addToCart('DSLR Camera',45000)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <div class="image-box">Headphones</div>
+    <h3>Bluetooth Headphones</h3>
+    <p class="price">₹3,000</p>
+    <span class="discount">30% OFF</span>
+    <button onclick="addToCart('Bluetooth Headphones',3000)">Add to Cart</button>
+  </div>
+
+</div>
+
+<script src="cart.js"></script>
+</body>
+</html>
